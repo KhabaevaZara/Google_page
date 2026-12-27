@@ -33,7 +33,7 @@ header a:hover {
 .svg {
     width: 20px;
     height: 20px;
-    content: ;
+    content: "" ;
 }
 
 .avatar {
@@ -90,6 +90,66 @@ main {
     color: #EA4335; 
     }
 
+
+
+.search-bar {
+    width: 100%;
+    max-width: 680px;
+    height: 48px;
+    border: 1px solid #dfe1e5;
+    border-radius: 24px;
+    display: flex;
+    align-items: center;
+    padding: 0 16px;
+    box-shadow: 0 1px 6px rgba(32, 33, 36, 0.12);
+    margin-bottom: 30px;
+    background: #fff;
+}
+
+.search-plus {
+    font-size: 24px;
+    color: #202124;
+    margin-right: 12px;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.search-input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    color: #202124;
+}
+
+.search-input::placeholder {
+    color: #80868b;
+}
+
+.search-actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.ai-btn {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background-color: #f1f3f4;
+    padding: 6px 12px;
+    border-radius: 18px;
+    font-size: 13px;
+    color: black;
+    cursor: pointer;
+}
+
+.ai-icon {
+    position: relative;
+    width: 10px;
+    height: 10px;
+}
+
 .new_page{
     display: flex;
     flex-direction: column;
@@ -107,9 +167,10 @@ main {
     align-items: center;
     justify-content: center;
     font-size: 22px;
-    color: #202124;
+    color: black;
     margin-bottom: 8px;
 }
+
 
 .new_page:hover .plus {
     background-color: #e8eaed;
