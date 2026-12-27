@@ -132,7 +132,7 @@ main {
     gap: 14px;
 }
 
-.ai-btn {
+.ai {
     display: flex;
     align-items: center;
     gap: 5px;
@@ -141,6 +141,7 @@ main {
     border-radius: 18px;
     font-size: 13px;
     color: black;
+    border: 1px solid transparent;
     cursor: pointer;
 }
 
