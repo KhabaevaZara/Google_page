@@ -1,0 +1,149 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: black;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+}
+
+header {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 12px 20px;
+    gap: 18px;
+}
+
+header a:hover {
+    text-decoration: underline;
+}
+
+.svg {
+    width: 20px;
+    height: 20px;
+    content: ;
+}
+
+.avatar {
+    width: 32px;
+    height: 32px;
+    background-color: grey;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.avatar {
+    text-decoration: none;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 90px;
+}
+
+.logo {
+    font-size: 90px;
+    font-weight: 500;
+    letter-spacing: -15px;
+    margin-bottom: 40px;
+    user-select: none;
+}
+
+.logo .G { 
+    font-size: 100px;
+    color: #4285F4; 
+    }
+.logo .O1 { 
+    font-size: 100px;
+    color: #EA4335;
+    }
+.logo .O2 { 
+    font-size: 100px;
+    color: #FBBC05; 
+    } 
+.logo .L {
+    font-size: 100px;
+    color: #34A853; 
+    }
+.logo .E {
+    font-size: 100px; 
+    color: #EA4335; 
+    }
+
+.new_page{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.plus {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: #f1f3f4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    color: #202124;
+    margin-bottom: 8px;
+}
+
+.new_page:hover .plus {
+    background-color: #e8eaed;
+}
+
+.label {
+    font-size: 15px;
+    font-family: 'Times New Roman', Times, serif;
+    color: #3c4043;
+}
+
+footer {
+    position: fixed;
+    bottom: 14px;
+    right: 14px;
+}
+
+.setting {
+    display: flex;
+    align-items: center;
+    background-color: #e8f0fe;
+    color: #1967d2;
+    padding: 8px 14px;
+    border-radius: 16px;
+    font-size: 12px;
+    cursor: pointer;
+    box-shadow: 0 1px 3px lightgray;
+}
+
+.seting::before {
+    margin-right: 6px;
+    font-size: 12px;
+}
+
+.setting:hover {
+    background-color: #d2e3fc;
+}
